@@ -2,7 +2,7 @@ Distinct uses the twitter streaming API. To use it, you need your own twitter ac
 
 Here are the steps required:
 
-1. Create a twitter account
+1. Create a twitter account.
 
 2. Visit https://apps.twitter.com/ and log in.
 
