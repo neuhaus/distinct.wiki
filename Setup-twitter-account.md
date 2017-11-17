@@ -6,7 +6,7 @@ Here are the steps required:
 
 2. Visit https://apps.twitter.com/ and log in.
 
-3. Click "Create new app".
+3. Click _Create new app_.
 
 4. Fill out the form, agree to the terms and click _Create your Twitter application_.
 
