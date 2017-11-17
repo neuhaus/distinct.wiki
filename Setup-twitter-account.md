@@ -8,10 +8,10 @@ Here are the steps required:
 
 3. Click "Create new app".
 
-4. Fill out the form, agree to the terms and click "Create your Twitter application".
+4. Fill out the form, agree to the terms and click _Create your Twitter application_.
 
-5. Visit the "API keys" tab and put the "API key" and the "API secret" in your `distinct.ini` file.
+5. Visit the _API keys_ tab and put the _API key_ and the _API secret_ in your `distinct.ini` file.
 
-6. Click "Create my access token" and copy the "Access token" and "Access token secret" to the `distinct.ini` file also.
+6. Click _Create my access token_ and copy the _Access token_ and _Access token secret_ to the `distinct.ini` file also.
 
 That's it!
